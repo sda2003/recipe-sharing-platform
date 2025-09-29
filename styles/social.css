@@ -1,0 +1,238 @@
+/* Social/Community Page Specific Styles */
+
+/* Page Header */
+.social-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.social-header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+    color: var(--text-dark);
+}
+
+.social-header p {
+    color: var(--text-light);
+    font-size: 1.1rem;
+}
+
+/* Section Spacing */
+.trending-section,
+.contributors-section,
+.activity-section,
+.guidelines-section {
+    margin-bottom: 60px;
+}
+
+.trending-section h2,
+.contributors-section h2,
+.activity-section h2,
+.guidelines-section h2 {
+    margin-bottom: 30px;
+    color: var(--text-dark);
+}
+
+/* Community Stats */
+.community-stats {
+    background: linear-gradient(135deg, var(--primary-color) 0%, var(--accent-color) 100%);
+    padding: 50px 30px;
+    border-radius: var(--border-radius);
+    margin-bottom: 60px;
+}
+
+.stats-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 30px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.stat-item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    color: white;
+}
+
+.stat-icon {
+    font-size: 2.5rem;
+    opacity: 0.9;
+}
+
+.stat-number {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.stat-label {
+    font-size: 0.9rem;
+    opacity: 0.9;
+}
+
+/* Contributors Section */
+.contributors-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.contributor-card {
+    background: var(--bg-white);
+    padding: 25px;
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+    text-align: center;
+    transition: var(--transition);
+}
+
+.contributor-card:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-hover);
+}
+
+.contributor-avatar img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+    border: 3px solid var(--primary-color);
+}
+
+.contributor-info h3 {
+    margin-bottom: 5px;
+    color: var(--text-dark);
+}
+
+.contributor-info p {
+    color: var(--text-light);
+    margin-bottom: 10px;
+}
+
+.contributor-stats {
+    margin-bottom: 15px;
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+/* Activity Feed */
+.activity-feed {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.activity-item {
+    display: flex;
+    gap: 15px;
+    padding: 20px;
+    background: var(--bg-white);
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+}
+
+.activity-avatar img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.activity-content {
+    flex: 1;
+}
+
+.activity-header {
+    margin-bottom: 8px;
+}
+
+.activity-user {
+    font-weight: 600;
+    color: var(--text-dark);
+}
+
+.activity-action {
+    color: var(--text-light);
+}
+
+.activity-recipe {
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.activity-recipe:hover {
+    text-decoration: underline;
+}
+
+.activity-text {
+    color: var(--text-dark);
+    margin-bottom: 8px;
+    line-height: 1.5;
+}
+
+.activity-time {
+    color: var(--text-light);
+    font-size: 0.9rem;
+}
+
+/* Guidelines Section */
+.guidelines-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.guideline-item {
+    background: var(--bg-white);
+    padding: 30px;
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+    text-align: center;
+    transition: var(--transition);
+}
+
+.guideline-item:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-hover);
+}
+
+.guideline-icon {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.guideline-item h3 {
+    margin-bottom: 15px;
+    color: var(--text-dark);
+}
+
+.guideline-item p {
+    color: var(--text-light);
+    line-height: 1.6;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .stats-container {
+        grid-template-columns: 1fr;
+    }
+    
+    .contributors-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .guidelines-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .activity-item {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+

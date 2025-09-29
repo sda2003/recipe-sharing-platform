@@ -1,0 +1,15 @@
+---
+description:  >
+   Project must only use pure PHP, HTML, CSS, and JavaScript.
+  External assets such as 3D models, images, audio, and videos 
+  may be used to enhance design. No frameworks or libraries 
+  (e.g., React, Angular, Vue, Bootstrap, Laravel, Tailwind, jQuery) 
+  are allowed. Only vanilla code is permitted.
+
+globs:
+  - "**/*.php"
+  - "**/*.html"
+  - "**/*.css"
+  - "**/*.js"
+alwaysApply: true
+---
