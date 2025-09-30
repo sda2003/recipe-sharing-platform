@@ -160,7 +160,7 @@ $pending_comments_result = mysqli_query($conn, $pending_comments_query);
                 <?php while ($recipe = mysqli_fetch_assoc($pending_recipes_result)): ?>
                     <div class="activity-item">
                         <div class="activity-image">
-                            <img src="<?php echo $recipe['featured_image'] ?: 'assets/images/placeholder-recipe.jpg'; ?>" 
+                            <img src="<?php echo $recipe['featured_image'] ?: '../assets/images/placeholder-recipe.jpg'; ?>" 
                                  alt="<?php echo htmlspecialchars($recipe['title']); ?>">
                         </div>
                         <div class="activity-content">

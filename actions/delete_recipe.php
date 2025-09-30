@@ -2,21 +2,15 @@
 require_once '../config/db.php';
 include '../includes/functions.php';
 
-// Debug: Log the request
-error_log("Delete recipe request - Recipe ID: " . ($_GET['id'] ?? 'not set'));
-
 // Check if user is logged in using the same method as other pages
 if (!$current_user) {
-    error_log("Delete recipe - User not logged in");
     header("Location: login.php");
     exit();
 }
 
 $recipe_id = (int)($_GET['id'] ?? 0);
-error_log("Delete recipe - Parsed Recipe ID: " . $recipe_id);
 
 if (!$recipe_id) {
-    error_log("Delete recipe - Invalid recipe ID");
     header("Location: recipes.php");
     exit();
 }
@@ -90,11 +84,9 @@ $stmt = mysqli_prepare($conn, $delete_recipe_query);
 mysqli_stmt_bind_param($stmt, "i", $recipe_id);
 
 if (mysqli_stmt_execute($stmt)) {
-    error_log("Delete recipe - Successfully deleted recipe ID: " . $recipe_id);
     $_SESSION['success_message'] = 'Recipe deleted successfully.';
     header("Location: recipes.php");
 } else {
-    error_log("Delete recipe - Error deleting recipe ID: " . $recipe_id . " - " . mysqli_error($conn));
     $_SESSION['error_message'] = 'Error deleting recipe. Please try again.';
     header("Location: recipe_view.php?id=" . $recipe_id);
 }

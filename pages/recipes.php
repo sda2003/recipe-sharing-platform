@@ -74,6 +74,14 @@ $categories_result = mysqli_query($conn, $categories_query);
         <p>Discover amazing recipes from our community</p>
     </div>
     
+    <?php if (isset($_SESSION['success_message'])): ?>
+        <div class="alert alert-success"><?php echo $_SESSION['success_message']; unset($_SESSION['success_message']); ?></div>
+    <?php endif; ?>
+    
+    <?php if (isset($_SESSION['error_message'])): ?>
+        <div class="alert alert-error"><?php echo $_SESSION['error_message']; unset($_SESSION['error_message']); ?></div>
+    <?php endif; ?>
+    
     <!-- Filters -->
     <div class="filters-section">
         <form method="GET" class="filters-form">

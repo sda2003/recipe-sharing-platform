@@ -63,7 +63,7 @@ $page_title = $recipe['title'];
         <!-- Recipe Header -->
         <div class="recipe-header">
             <div class="recipe-image-container">
-                <img src="<?php echo $recipe['featured_image'] ?: 'assets/images/placeholder-recipe.jpg'; ?>" 
+                <img src="<?php echo $recipe['featured_image'] ?: '../assets/images/placeholder-recipe.jpg'; ?>" 
                      alt="<?php echo htmlspecialchars($recipe['title']); ?>" 
                      class="recipe-main-image">
             </div>
@@ -232,12 +232,8 @@ function shareRecipe() {
 }
 
 function confirmDelete(recipeId) {
-    console.log('Delete button clicked for recipe ID:', recipeId);
     if (confirm('Are you sure you want to delete this recipe? This action cannot be undone.')) {
-        console.log('User confirmed deletion, redirecting to:', '../actions/delete_recipe.php?id=' + recipeId);
         window.location.href = '../actions/delete_recipe.php?id=' + recipeId;
-    } else {
-        console.log('User cancelled deletion');
     }
 }
 </script>
